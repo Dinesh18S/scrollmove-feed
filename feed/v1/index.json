@@ -22,6 +22,16 @@
       "notify": true
     },
     {
+      "id": "match-week-4",
+      "title": "Match Week: Game 4",
+      "publishedAt": "2026-11-28T18:00:00Z",
+      "pro": false,
+      "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-4.json",
+      "sha256": "ab6681ba4d4141773a1dec26791552f8b94e217861182c94744124ee7599f864",
+      "blurb": "Gukesh vs Sindarov, drawn in 34 moves. Two only moves kept Black safe. Find them!",
+      "notify": true
+    },
+    {
       "id": "train-week-2026-11-23",
       "title": "Master, week of 2026-11-23",
       "publishedAt": "2026-11-23T00:00:00Z",

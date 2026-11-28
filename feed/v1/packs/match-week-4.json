@@ -1,0 +1,22 @@
+{
+  "id": "match-week-4",
+  "title": "Match Week: Game 4",
+  "puzzles": [
+    {
+      "id": "mw4-01",
+      "fen": "4rrk1/2pq2pp/p7/Pp1p1b2/1Q1P4/5B1P/2P2PP1/R3R1K1 w - - 1 21",
+      "moves": "e1e8 f8e8",
+      "rating": 1400,
+      "themes": "defensiveMove middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw"
+    },
+    {
+      "id": "mw4-02",
+      "fen": "6k1/2pq2pp/p7/Pp1p4/3P4/5B1P/2b2PP1/4Q1K1 w - - 0 24",
+      "moves": "f3d5 g8f8",
+      "rating": 1600,
+      "themes": "defensiveMove middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw"
+    }
+  ]
+}
