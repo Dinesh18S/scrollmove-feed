@@ -32,12 +32,12 @@
       "notify": true
     },
     {
-      "id": "train-week-2026-11-23",
-      "title": "Master, week of 2026-11-23",
-      "publishedAt": "2026-11-23T00:00:00Z",
+      "id": "train-week-2026-11-30",
+      "title": "Master, week of 2026-11-30",
+      "publishedAt": "2026-11-30T00:00:00Z",
       "pro": true,
-      "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/train-week-2026-11-23.json",
-      "sha256": "1b2c7f6bf797b91c824486aa050fc1d1ede00a0a5ba7cc92ecc456adc288b20b"
+      "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/train-week-2026-11-30.json",
+      "sha256": "6765ffc053106769927d2f823140f312651f87b2854bb62adc0eb83c3d77a285"
     }
   ]
 }
