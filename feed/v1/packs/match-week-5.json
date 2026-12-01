@@ -1,0 +1,38 @@
+{
+  "id": "match-week-5",
+  "title": "Match Week: Game 5",
+  "puzzles": [
+    {
+      "id": "mw5-01",
+      "fen": "3rk3/5p1p/p3p1pP/1p2P1P1/P1p5/2P2PK1/1P1Q4/R7 b - - 0 32",
+      "moves": "d8d2 a4b5",
+      "rating": 1500,
+      "themes": "advantage endgame rookEndgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5"
+    },
+    {
+      "id": "mw5-02",
+      "fen": "4k3/5p1p/p3p1pP/1P2P1P1/2p5/2P2PK1/1P1r4/R7 b - - 0 33",
+      "moves": "a6b5 a1a8",
+      "rating": 1400,
+      "themes": "advantage endgame rookEndgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5"
+    },
+    {
+      "id": "mw5-03",
+      "fen": "7R/4kp1p/4p1pP/1p2P1P1/2p5/2P2PK1/1P1r4/8 b - - 3 35",
+      "moves": "d2d8 h8h7",
+      "rating": 1300,
+      "themes": "advantage endgame rookEndgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5"
+    },
+    {
+      "id": "mw5-04",
+      "fen": "6k1/6R1/4P2P/1p3p2/2p5/2P3K1/4r3/8 b - - 2 46",
+      "moves": "g8h8 e6e7",
+      "rating": 1700,
+      "themes": "crushing advancedPawn endgame rookEndgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "match-week-6",
+  "title": "Match Week: Game 6",
+  "puzzles": [
+    {
+      "id": "mw6-01",
+      "fen": "r1bq2k1/pp2p1bp/1nn3p1/3p4/8/2N1BrQ1/PPP2PPP/2KR1B1R w - - 0 14",
+      "moves": "g3f3 d5d4",
+      "rating": 1600,
+      "themes": "defensiveMove middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF/q6Dz7E8d"
+    },
+    {
+      "id": "mw6-02",
+      "fen": "2r3k1/pp2p1bp/1nq3p1/3b4/2npNB2/P2B4/1PP1QPPP/2K1R2R w - - 11 23",
+      "moves": "e2g4 b6a4",
+      "rating": 1800,
+      "themes": "crushing middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF/q6Dz7E8d"
+    }
+  ]
+}
