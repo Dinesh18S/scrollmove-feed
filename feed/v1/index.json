@@ -10,6 +10,15 @@
         "fr": "Des succès, un accueil plus calme et plus encore.",
         "it": "Traguardi, una Home più tranquilla e altro ancora."
       }
+    },
+    "ios": {
+      "latest": "1.0.2",
+      "note": {
+        "en": "Achievements, a calmer Home and more.",
+        "de": "Erfolge, ein ruhigerer Start und mehr.",
+        "fr": "Des succès, un accueil plus calme et plus encore.",
+        "it": "Traguardi, una Home più tranquilla e altro ancora."
+      }
     }
   },
   "packs": [
