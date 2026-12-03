@@ -82,12 +82,23 @@
       "event": "title-match-2026"
     },
     {
+      "id": "match-week-7",
+      "title": "Match Week: Game 7",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "pro": false,
+      "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-7.json",
+      "sha256": "dfcf80477889d6be721dab3801495119d4f95c765e241170407723d69337d12f",
+      "blurb": "Sindarov vs Gukesh, drawn in 48 moves. One check had only one safe answer.",
+      "notify": true,
+      "event": "title-match-2026"
+    },
+    {
       "id": "train-week-2026-11-30",
       "title": "Master, week of 2026-11-30",
       "publishedAt": "2026-11-30T00:00:00Z",
       "pro": true,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/train-week-2026-11-30.json",
-      "sha256": "6765ffc053106769927d2f823140f312651f87b2854bb62adc0eb83c3d77a285"
+      "sha256": "b98b78ca9e954d78a18c2bb0151ced0db4f02e8a6dbf7f288d1763614954c8bf"
     }
   ]
 }

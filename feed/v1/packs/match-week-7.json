@@ -1,0 +1,22 @@
+{
+  "id": "match-week-7",
+  "title": "Match Week: Game 7",
+  "puzzles": [
+    {
+      "id": "mw7-01",
+      "fen": "2kr1n1r/pppqb1p1/2n5/3p1p2/3P1PNp/P1NQB2P/1PP3P1/1K2R2R w - - 0 19",
+      "moves": "g4e5 c6e5",
+      "rating": 1200,
+      "themes": "middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq"
+    },
+    {
+      "id": "mw7-02",
+      "fen": "4kb2/1p6/p3n3/2PNr3/2p2p2/P7/KPP3R1/3R2Br w - - 0 37",
+      "moves": "d5f6 e8f7",
+      "rating": 1600,
+      "themes": "defensiveMove endgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq"
+    }
+  ]
+}
