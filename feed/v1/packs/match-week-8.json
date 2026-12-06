@@ -1,0 +1,22 @@
+{
+  "id": "match-week-8",
+  "title": "Match Week: Game 8",
+  "puzzles": [
+    {
+      "id": "mw8-01",
+      "fen": "r4rk1/p3ppbp/1p3np1/3q4/3Q4/1P3PP1/PB3PBP/2KR3R b - - 1 14",
+      "moves": "a8c8 c1b1",
+      "rating": 1500,
+      "themes": "defensiveMove middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn"
+    },
+    {
+      "id": "mw8-02",
+      "fen": "2rr2k1/p3ppbp/1p4p1/3n4/5P2/1P4P1/PB3PBP/1K1R3R b - - 0 17",
+      "moves": "d5c3 b2c3",
+      "rating": 1200,
+      "themes": "defensiveMove middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn"
+    }
+  ]
+}

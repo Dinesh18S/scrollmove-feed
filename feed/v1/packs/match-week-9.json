@@ -1,0 +1,30 @@
+{
+  "id": "match-week-9",
+  "title": "Match Week: Game 9",
+  "puzzles": [
+    {
+      "id": "mw9-01",
+      "fen": "r6b/3k4/1q1p2p1/6Bn/1P1pP3/p1PQ1P2/N7/1KR5 w - - 0 32",
+      "moves": "e4e5 d6e5",
+      "rating": 1400,
+      "themes": "defensiveMove middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX"
+    },
+    {
+      "id": "mw9-02",
+      "fen": "r6b/3k4/1q4p1/4p1Bn/1P1p4/p1PQ1P2/N7/1KR5 w - - 0 33",
+      "moves": "d3c4 b6e6",
+      "rating": 1700,
+      "themes": "defensiveMove middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX"
+    },
+    {
+      "id": "mw9-03",
+      "fen": "r6b/3k4/4q1p1/4p1Bn/1PQp4/p1P2P2/N7/1KR5 w - - 2 34",
+      "moves": "c4b5 e6c6",
+      "rating": 1500,
+      "themes": "defensiveMove middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX"
+    }
+  ]
+}
