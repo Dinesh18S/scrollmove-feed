@@ -136,6 +136,17 @@
       "event": "title-match-2026"
     },
     {
+      "id": "match-week-12",
+      "title": "Match Week: Game 12",
+      "publishedAt": "2026-12-08T18:30:00Z",
+      "pro": false,
+      "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-12.json",
+      "sha256": "37de281e75ee5b9fe6949acac4ff77dc0c9cb06f8db019e9ea6965a45f9193a8",
+      "blurb": "Sindarov beat Gukesh in 33 moves. One move punished the blunder. Can you find it?",
+      "notify": true,
+      "event": "title-match-2026"
+    },
+    {
       "id": "train-week-2026-12-07",
       "title": "Master, week of 2026-12-07",
       "publishedAt": "2026-12-07T00:00:00Z",

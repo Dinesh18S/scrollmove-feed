@@ -1,0 +1,14 @@
+{
+  "id": "match-week-12",
+  "title": "Match Week: Game 12",
+  "puzzles": [
+    {
+      "id": "mw12-01",
+      "fen": "1k2r3/1ppbrpR1/p2pq3/7p/2PB1b1P/1PPB1P2/P1K2Q2/7R w - - 2 32",
+      "moves": "f2g2 c7c5",
+      "rating": 1700,
+      "themes": "crushing middlegame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi/AiVxfFne"
+    }
+  ]
+}
