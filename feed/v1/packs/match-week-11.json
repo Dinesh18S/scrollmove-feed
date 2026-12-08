@@ -1,0 +1,22 @@
+{
+  "id": "match-week-11",
+  "title": "Match Week: Game 11",
+  "puzzles": [
+    {
+      "id": "mw11-01",
+      "fen": "8/p7/3rkp2/P1R1p1p1/6P1/4P3/5K2/8 b - - 1 47",
+      "moves": "d6d5 c5c6",
+      "rating": 1500,
+      "themes": "defensiveMove endgame rookEndgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc"
+    },
+    {
+      "id": "mw11-02",
+      "fen": "8/3k4/p4p2/r5p1/4R1P1/4P3/8/4K3 w - - 0 56",
+      "moves": "e4d4 d7c6",
+      "rating": 1600,
+      "themes": "advantage endgame rookEndgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc"
+    }
+  ]
+}
