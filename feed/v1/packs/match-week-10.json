@@ -9,7 +9,13 @@
       "rating": 1300,
       "themes": "middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF",
-      "refute": "h2g3 h4g3 h7f6 g7f6 f2g3 e8e3"
+      "refute": "h2g3 h4g3 h7f6 g7f6 f2g3 e8e3",
+      "note": {
+        "en": "Their queen attacks yours on h2, and your knight on h7 has no safe way back. Nxf6+ solves both: it takes the bishop with check, so the knight trades itself for a piece before it is trapped. Qxh4? Bxh4 or Rh1? Qxh2 leave you worse.",
+        "de": "Ihre Dame greift deine auf h2 an, und dein Springer auf h7 hat keinen sicheren Rückweg. Nxf6+ löst beides: Er schlägt den Läufer mit Schach und tauscht sich gegen eine Figur, bevor er gefangen ist. Qxh4? Bxh4 oder Rh1? Qxh2 lassen dich schlechter stehen.",
+        "fr": "Leur dame attaque la tienne en h2, et ton cavalier h7 n'a pas de retraite sûre. Nxf6+ règle les deux : il prend le fou avec échec et s'échange contre une pièce avant d'être pris au piège. Qxh4? Bxh4 ou Rh1? Qxh2 te laissent moins bien.",
+        "it": "La loro donna attacca la tua in h2, e il tuo cavallo in h7 non ha una ritirata sicura. Nxf6+ risolve entrambe le cose: prende l'alfiere con scacco e si cambia con un pezzo prima di restare intrappolato. Qxh4? Bxh4 o Rh1? Qxh2 ti lasciano peggio."
+      }
     },
     {
       "id": "mw10-02",
@@ -18,7 +24,13 @@
       "rating": 1600,
       "themes": "defensiveMove endgame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF",
-      "refute": "e5e4 h1h8 f8e7 e3e4"
+      "refute": "e5e4 h1h8 f8e7 e3e4",
+      "note": {
+        "en": "Their pawn attacks your queen. Qe6 is the only good square: it keeps guarding your rook on e8. On c5 or b5, Rh8+ Ke7 Rxe8+ wins the rook. Qxe4? loses the queen: after Rh8+ Ke7 your king blocks your own rook, and Qxe4+ takes with check.",
+        "de": "Ihr Bauer greift deine Dame an. Qe6 ist das einzige gute Feld: Sie deckt weiter deinen Turm auf e8. Auf c5 oder b5 gewinnt Rh8+ Ke7 Rxe8+ den Turm. Qxe4? verliert die Dame: Nach Rh8+ Ke7 versperrt dein König deinem Turm den Weg, und Qxe4+ schlägt mit Schach.",
+        "fr": "Leur pion attaque ta dame. Qe6 est la seule bonne case : elle protège toujours ta tour e8. En c5 ou b5, Rh8+ Ke7 Rxe8+ gagne la tour. Qxe4? perd la dame : après Rh8+ Ke7, ton roi bloque ta propre tour, et Qxe4+ prend avec échec.",
+        "it": "Il loro pedone attacca la tua donna. Qe6 è l'unica casa buona: continua a difendere la tua torre in e8. In c5 o b5, Rh8+ Ke7 Rxe8+ vince la torre. Qxe4? perde la donna: dopo Rh8+ Ke7 il tuo re blocca la tua torre, e Qxe4+ cattura con scacco."
+      }
     },
     {
       "id": "mw10-03",
@@ -27,7 +39,13 @@
       "rating": 1500,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF",
-      "refute": "g4g7 c4d3 c2d3 e5f5"
+      "refute": "g4g7 c4d3 c2d3 e5f5",
+      "note": {
+        "en": "Their pawn on c4 attacks your bishop. Bf1 is the only safe square: on e2 it falls to Qxe2 (their rook on e8 backs up the queen), on e4 to dxe4, and Bxc4? dxc4 gives a piece for two pawns.",
+        "de": "Ihr Bauer auf c4 greift deinen Läufer an. Bf1 ist das einzige sichere Feld: Auf e2 fällt er durch Qxe2 (ihr Turm auf e8 steht hinter der Dame), auf e4 durch dxe4, und Bxc4? dxc4 gibt eine Figur für zwei Bauern.",
+        "fr": "Leur pion c4 attaque ton fou. Bf1 est la seule case sûre : en e2 il tombe sur Qxe2 (leur tour e8 soutient la dame), en e4 sur dxe4, et Bxc4? dxc4 donne une pièce pour deux pions.",
+        "it": "Il loro pedone in c4 attacca il tuo alfiere. Bf1 è l'unica casa sicura: in e2 cade per Qxe2 (la loro torre in e8 sostiene la donna), in e4 per dxe4, e Bxc4? dxc4 dà un pezzo per due pedoni."
+      }
     },
     {
       "id": "mw10-04",
@@ -36,7 +54,13 @@
       "rating": 1400,
       "themes": "defensiveMove endgame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF",
-      "refute": "h4c4 d5c4 f6f7"
+      "refute": "h4c4 d5c4 f6f7",
+      "note": {
+        "en": "Their queen on c2 threatens Qxa4+ and a mating attack. Qxf7+ gains time with check and then takes the rook on e8, and the game ends in a draw by repeated checks. Slower moves get mated: Bxc4? Qxa4+ Kb1 Re1#.",
+        "de": "Ihre Dame auf c2 droht Qxa4+ und einen Mattangriff. Qxf7+ gewinnt Zeit mit Schach und schlägt dann den Turm auf e8, und die Partie endet remis durch Dauerschach. Langsamere Züge werden matt: Bxc4? Qxa4+ Kb1 Re1#.",
+        "fr": "Leur dame c2 menace Qxa4+ et une attaque de mat. Qxf7+ gagne du temps avec échec puis prend la tour e8, et la partie finit nulle par échec perpétuel. Les coups plus lents sont matés : Bxc4? Qxa4+ Kb1 Re1#.",
+        "it": "La loro donna in c2 minaccia Qxa4+ e un attacco di matto. Qxf7+ guadagna tempo con scacco e poi prende la torre in e8, e la partita finisce patta per scacco perpetuo. Le mosse più lente prendono matto: Bxc4? Qxa4+ Kb1 Re1#."
+      }
     }
   ]
 }

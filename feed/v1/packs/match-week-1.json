@@ -9,7 +9,13 @@
       "rating": 1300,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-1/xLgOJ6cb/j7pdr7s2",
-      "refute": "g8d8 d1d8 a8d8 f5e6"
+      "refute": "g8d8 d1d8 a8d8 f5e6",
+      "note": {
+        "en": "Their pawn on f5 attacks your bishop on e6. Take it: gxf5. If the bishop steps back to d7 or c8, Bg5+ Kf8 Bxh6+ follows, your rook has to block on g7, it is pinned there, and you lose material.",
+        "de": "Ihr Bauer auf f5 greift deinen Läufer auf e6 an. Schlag ihn: gxf5. Zieht der Läufer nach d7 oder c8 zurück, folgt Bg5+ Kf8 Bxh6+, dein Turm muss auf g7 dazwischen, ist dort gefesselt, und du verlierst Material.",
+        "fr": "Leur pion f5 attaque ton fou en e6. Prends-le : gxf5. Si le fou recule en d7 ou c8, Bg5+ Kf8 Bxh6+ suit, ta tour doit s'interposer en g7, elle y est clouée, et tu perds du matériel.",
+        "it": "Il loro pedone in f5 attacca il tuo alfiere in e6. Catturalo: gxf5. Se l'alfiere torna in d7 o c8, segue Bg5+ Kf8 Bxh6+, la tua torre deve interporsi in g7, lì è inchiodata, e perdi materiale."
+      }
     },
     {
       "id": "mw1-02",
@@ -18,7 +24,13 @@
       "rating": 1400,
       "themes": "middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-1/xLgOJ6cb/j7pdr7s2",
-      "refute": "g1h1 f5g4 e1d3 g4h3"
+      "refute": "g1h1 f5g4 e1d3 g4h3",
+      "note": {
+        "en": "Take back with check: Nxf5+. The knight lands with tempo. After gxf5? instead, Rxg3+ takes your knight with check, and you end up worse.",
+        "de": "Schlag mit Schach zurück: Nxf5+. Der Springer kommt mit Tempo. Nach gxf5? dagegen schlägt Rxg3+ deinen Springer mit Schach, und du stehst schlechter.",
+        "fr": "Reprends avec échec : Nxf5+. Le cavalier arrive avec gain de temps. Après gxf5? par contre, Rxg3+ prend ton cavalier avec échec, et tu es moins bien.",
+        "it": "Riprendi con scacco: Nxf5+. Il cavallo arriva guadagnando tempo. Dopo gxf5? invece, Rxg3+ cattura il tuo cavallo con scacco, e stai peggio."
+      }
     },
     {
       "id": "mw1-03",
@@ -27,7 +39,13 @@
       "rating": 1700,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-1/xLgOJ6cb/j7pdr7s2",
-      "refute": "g7f6 h6g5 f6g7 g5d8 a8d8"
+      "refute": "g7f6 h6g5 f6g7 g5d8 a8d8",
+      "note": {
+        "en": "Only Kg8 is safe. On f6 or g6, Bg5 (with check, or after Nf4+) wins your rook on d8. On h7 or h8, Bd2+ is a discovered check from the rook on h5, and Bxc3 then wins your bishop.",
+        "de": "Nur Kg8 ist sicher. Auf f6 oder g6 gewinnt Bg5 (mit Schach oder nach Nf4+) deinen Turm auf d8. Auf h7 oder h8 ist Bd2+ ein Abzugsschach vom Turm auf h5, und Bxc3 gewinnt danach deinen Läufer.",
+        "fr": "Seul Kg8 est sûr. En f6 ou g6, Bg5 (avec échec, ou après Nf4+) gagne ta tour en d8. En h7 ou h8, Bd2+ est un échec à la découverte de la tour h5, puis Bxc3 gagne ton fou.",
+        "it": "Solo Kg8 è sicuro. In f6 o g6, Bg5 (con scacco, o dopo Nf4+) vince la tua torre in d8. In h7 o h8, Bd2+ è uno scacco di scoperta della torre in h5, e poi Bxc3 vince il tuo alfiere."
+      }
     },
     {
       "id": "mw1-04",
@@ -36,7 +54,13 @@
       "rating": 1500,
       "themes": "defensiveMove hangingPiece middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-1/xLgOJ6cb/j7pdr7s2",
-      "refute": "g1g2 h7h6"
+      "refute": "g1g2 h7h6",
+      "note": {
+        "en": "Their king attacks your bishop on h6. Rh5 guards it along the h-file. Retreating with Bf8 fails to Rxf8, and moves like Kg2 simply drop the bishop to Kxh6.",
+        "de": "Ihr König greift deinen Läufer auf h6 an. Rh5 deckt ihn über die h-Linie. Der Rückzug Bf8 scheitert an Rxf8, und Züge wie Kg2 verlieren den Läufer einfach an Kxh6.",
+        "fr": "Leur roi attaque ton fou en h6. Rh5 le protège par la colonne h. La retraite Bf8 échoue sur Rxf8, et des coups comme Kg2 perdent simplement le fou sur Kxh6.",
+        "it": "Il loro re attacca il tuo alfiere in h6. Rh5 lo protegge lungo la colonna h. La ritirata Bf8 fallisce per Rxf8, e mosse come Kg2 perdono semplicemente l'alfiere per Kxh6."
+      }
     }
   ]
 }

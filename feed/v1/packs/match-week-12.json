@@ -8,7 +8,13 @@
       "moves": "f2g2 c7c5",
       "rating": 1700,
       "themes": "crushing middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi/AiVxfFne"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi/AiVxfFne",
+      "note": {
+        "en": "c5 chases the bishop from d4, and it has nowhere good to go. Bxc5, Be3, Be5 or Bf6 lose it at once. On f2 it blocks their own queen, and Qe2+ breaks in; on g1, Qe1 wins it. Your queen and rooks on the e-file do the work.",
+        "de": "c5 vertreibt den Läufer von d4, und er hat kein gutes Feld. Bxc5, Be3, Be5 oder Bf6 verlieren ihn sofort. Auf f2 versperrt er der eigenen Dame den Weg, und Qe2+ dringt ein; auf g1 gewinnt Qe1 ihn. Deine Dame und Türme auf der e-Linie erledigen die Arbeit.",
+        "fr": "c5 chasse le fou de d4, et il n'a aucune bonne case. Bxc5, Be3, Be5 ou Bf6 le perdent tout de suite. En f2, il bloque sa propre dame, et Qe2+ fait irruption ; en g1, Qe1 le gagne. Ta dame et tes tours sur la colonne e font le travail.",
+        "it": "c5 caccia l'alfiere da d4, e non ha nessuna casa buona. Bxc5, Be3, Be5 o Bf6 lo perdono subito. In f2 blocca la propria donna, e Qe2+ sfonda; in g1, Qe1 lo vince. La tua donna e le torri sulla colonna e fanno il lavoro."
+      }
     }
   ]
 }

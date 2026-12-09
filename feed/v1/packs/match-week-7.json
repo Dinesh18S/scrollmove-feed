@@ -9,7 +9,13 @@
       "rating": 1200,
       "themes": "middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq",
-      "refute": "d7d6 e5f7 d6e6 f7h8"
+      "refute": "d7d6 e5f7 d6e6 f7h8",
+      "note": {
+        "en": "Their knight on e5 attacks your queen. Take it: Nxe5. If the queen steps away you lose material: Qe8 lets Qxf5+ (your queen was guarding f5), and Qd6 runs into Nf7, a fork of queen and rook.",
+        "de": "Ihr Springer auf e5 greift deine Dame an. Schlag ihn: Nxe5. Weicht die Dame aus, verlierst du Material: Qe8 erlaubt Qxf5+ (deine Dame hat f5 gedeckt), und Qd6 läuft in Nf7, eine Gabel gegen Dame und Turm.",
+        "fr": "Leur cavalier e5 attaque ta dame. Prends-le : Nxe5. Si la dame s'écarte, tu perds du matériel : Qe8 permet Qxf5+ (ta dame protégeait f5), et Qd6 tombe sur Nf7, une fourchette dame et tour.",
+        "it": "Il loro cavallo in e5 attacca la tua donna. Catturalo: Nxe5. Se la donna si sposta, perdi materiale: Qe8 permette Qxf5+ (la tua donna difendeva f5), e Qd6 finisce in Nf7, una forchetta di donna e torre."
+      }
     },
     {
       "id": "mw7-02",
@@ -17,7 +23,13 @@
       "moves": "d5f6 e8f7",
       "rating": 1600,
       "themes": "defensiveMove endgame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq",
+      "note": {
+        "en": "Both king moves attack the knight, but Ke7? stands on the diagonal of their bishop. Later Bc5+ comes with check, the bishop leaves g1, and Rd1 takes your rook on h1. On f7 that never happens.",
+        "de": "Beide Königszüge greifen den Springer an, aber Ke7? steht auf der Diagonale ihres Läufers. Später kommt Bc5+ mit Schach, der Läufer verlässt g1, und Rd1 schlägt deinen Turm auf h1. Auf f7 passiert das nie.",
+        "fr": "Les deux coups de roi attaquent le cavalier, mais Ke7? se place sur la diagonale de leur fou. Plus tard, Bc5+ arrive avec échec, le fou quitte g1, et Rd1 prend ta tour en h1. En f7, cela n'arrive jamais.",
+        "it": "Entrambe le mosse di re attaccano il cavallo, ma Ke7? sta sulla diagonale del loro alfiere. Più tardi arriva Bc5+ con scacco, l'alfiere lascia g1, e Rd1 cattura la tua torre in h1. In f7 questo non succede mai."
+      }
     }
   ]
 }

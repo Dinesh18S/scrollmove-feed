@@ -9,7 +9,13 @@
       "rating": 1600,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF/q6Dz7E8d",
-      "refute": "d8d6 e3b6"
+      "refute": "d8d6 e3b6",
+      "note": {
+        "en": "You are an exchange down. d4 attacks their knight on c3 and their bishop on e3 at once, so one of them has to give way and you get active. A slow move like Be6 allows Bxb6 Qxb6 Qe3, and you stay worse.",
+        "de": "Du hast eine Qualität weniger. d4 greift ihren Springer auf c3 und ihren Läufer auf e3 zugleich an: Eine Figur muss weichen, und du wirst aktiv. Ein langsamer Zug wie Be6 erlaubt Bxb6 Qxb6 Qe3, und du stehst weiter schlechter.",
+        "fr": "Tu as une qualité de moins. d4 attaque leur cavalier c3 et leur fou e3 en même temps : une pièce doit céder, et tu deviens actif. Un coup lent comme Be6 permet Bxb6 Qxb6 Qe3, et tu restes moins bien.",
+        "it": "Hai una qualità in meno. d4 attacca insieme il loro cavallo in c3 e il loro alfiere in e3: un pezzo deve cedere, e tu diventi attivo. Una mossa lenta come Be6 permette Bxb6 Qxb6 Qe3, e resti peggio."
+      }
     },
     {
       "id": "mw6-02",
@@ -17,7 +23,13 @@
       "moves": "e2g4 b6a4",
       "rating": 1800,
       "themes": "crushing middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF/q6Dz7E8d"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF/q6Dz7E8d",
+      "note": {
+        "en": "Na4 brings your second knight next to their king: both knights now hit b2, in front of their king on c1. After Re2 Naxb2 the attack breaks through. Other moves keep only a small edge.",
+        "de": "Na4 bringt deinen zweiten Springer neben ihren König: Beide Springer greifen jetzt b2 an, direkt vor ihrem König auf c1. Nach Re2 Naxb2 bricht der Angriff durch. Andere Züge behalten nur einen kleinen Vorteil.",
+        "fr": "Na4 amène ton second cavalier près de leur roi : les deux cavaliers attaquent maintenant b2, juste devant leur roi en c1. Après Re2 Naxb2, l'attaque passe. Les autres coups ne gardent qu'un petit avantage.",
+        "it": "Na4 porta il tuo secondo cavallo vicino al loro re: ora entrambi i cavalli attaccano b2, proprio davanti al loro re in c1. Dopo Re2 Naxb2 l'attacco sfonda. Le altre mosse tengono solo un piccolo vantaggio."
+      }
     }
   ]
 }

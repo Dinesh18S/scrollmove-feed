@@ -9,7 +9,13 @@
       "rating": 1500,
       "themes": "defensiveMove endgame rookEndgame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc",
-      "refute": "f2f3 d5c5"
+      "refute": "f2f3 d5c5",
+      "note": {
+        "en": "Their rook offers a trade and eyes your pawn on a5. Rc6+ first: after Rd6 your rook goes back to c5 and still guards a5. Moving the rook away drops the pawn to Rxa5, and Rxd5? Kxd5 leads to a lost pawn ending.",
+        "de": "Ihr Turm bietet einen Tausch an und zielt auf deinen Bauern a5. Zuerst Rc6+: Nach Rd6 geht dein Turm zurück nach c5 und deckt weiter a5. Zieht der Turm weg, fällt der Bauer durch Rxa5, und Rxd5? Kxd5 führt in ein verlorenes Bauernendspiel.",
+        "fr": "Leur tour propose un échange et vise ton pion a5. D'abord Rc6+ : après Rd6, ta tour revient en c5 et protège toujours a5. Si la tour s'en va, le pion tombe sur Rxa5, et Rxd5? Kxd5 mène à une finale de pions perdue.",
+        "it": "La loro torre offre il cambio e punta al tuo pedone a5. Prima Rc6+: dopo Rd6 la tua torre torna in c5 e difende ancora a5. Se la torre si allontana, il pedone cade per Rxa5, e Rxd5? Kxd5 porta a un finale di pedoni perso."
+      }
     },
     {
       "id": "mw11-02",
@@ -17,7 +23,13 @@
       "moves": "e4d4 d7c6",
       "rating": 1600,
       "themes": "advantage endgame rookEndgame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc",
+      "note": {
+        "en": "Kc6 steps out of check towards your a-pawn: next the king goes to b5 or c5 and helps the pawn run, while their king on e1 is far away. Other king moves keep only a small edge.",
+        "de": "Kc6 geht aus dem Schach in Richtung deines a-Bauern: Als Nächstes geht der König nach b5 oder c5 und hilft dem Bauern laufen, während ihr König auf e1 weit weg ist. Andere Königszüge behalten nur einen kleinen Vorteil.",
+        "fr": "Kc6 sort de l'échec en direction de ton pion a : ensuite le roi va en b5 ou c5 et aide le pion à avancer, pendant que leur roi en e1 est loin. Les autres coups de roi ne gardent qu'un petit avantage.",
+        "it": "Kc6 esce dallo scacco verso il tuo pedone a: poi il re va in b5 o c5 e aiuta il pedone ad avanzare, mentre il loro re in e1 è lontano. Le altre mosse di re tengono solo un piccolo vantaggio."
+      }
     }
   ]
 }

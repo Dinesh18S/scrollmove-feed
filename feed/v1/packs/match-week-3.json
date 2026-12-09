@@ -9,7 +9,13 @@
       "rating": 1600,
       "themes": "defensiveMove endgame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-3/fnmEB1kH/RD8sbYw1",
-      "refute": "c3d2 f3f2"
+      "refute": "c3d2 f3f2",
+      "note": {
+        "en": "Their king attacks your bishop on f2. Be1 saves it and still watches d2, so their d-pawn can't go on. Bxc5 grabs a pawn, but after Ke2 the d-pawn runs through d2 and becomes a queen.",
+        "de": "Ihr König greift deinen Läufer auf f2 an. Be1 rettet ihn und bewacht weiter d2, also kommt ihr d-Bauer nicht weiter. Bxc5 holt einen Bauern, aber nach Ke2 läuft der d-Bauer über d2 durch und wird eine Dame.",
+        "fr": "Leur roi attaque ton fou en f2. Be1 le sauve et surveille toujours d2, donc leur pion d ne peut pas avancer. Bxc5 prend un pion, mais après Ke2 le pion d passe par d2 et devient une dame.",
+        "it": "Il loro re attacca il tuo alfiere in f2. Be1 lo salva e continua a sorvegliare d2, così il loro pedone d non può avanzare. Bxc5 prende un pedone, ma dopo Ke2 il pedone d passa per d2 e diventa donna."
+      }
     },
     {
       "id": "mw3-02",
@@ -17,7 +23,13 @@
       "moves": "f3e2 e1d2",
       "rating": 1500,
       "themes": "defensiveMove endgame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-3/fnmEB1kH/RD8sbYw1"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-3/fnmEB1kH/RD8sbYw1",
+      "note": {
+        "en": "Their king attacks your bishop on e1. Bd2 saves it and stands right in front of their d-pawn, so the pawn can't move. Anywhere else it runs: after Bg3? d2 it becomes a queen next move.",
+        "de": "Ihr König greift deinen Läufer auf e1 an. Bd2 rettet ihn und steht direkt vor ihrem d-Bauern, der sich nicht mehr bewegen kann. Überall sonst läuft der Bauer: Nach Bg3? d2 wird er im nächsten Zug eine Dame.",
+        "fr": "Leur roi attaque ton fou en e1. Bd2 le sauve et se place juste devant leur pion d, qui ne peut plus bouger. Partout ailleurs, le pion file : après Bg3? d2, il devient une dame au coup suivant.",
+        "it": "Il loro re attacca il tuo alfiere in e1. Bd2 lo salva e si mette proprio davanti al loro pedone d, che non può più muoversi. Ovunque altro il pedone corre: dopo Bg3? d2 diventa donna alla mossa successiva."
+      }
     }
   ]
 }

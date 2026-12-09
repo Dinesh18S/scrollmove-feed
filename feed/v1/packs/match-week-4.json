@@ -9,7 +9,13 @@
       "rating": 1400,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw",
-      "refute": "g8f7 b4f8"
+      "refute": "g8f7 b4f8",
+      "note": {
+        "en": "Take back on e8 with the rook: Rxe8. Your rook on f8 was attacked by their queen on b4. After Qxe8? Bxd5+ wins a pawn with check, and Kf7? loses the rook to Qxf8+.",
+        "de": "Schlag mit dem Turm auf e8 zurück: Rxe8. Dein Turm auf f8 wurde von ihrer Dame auf b4 angegriffen. Nach Qxe8? gewinnt Bxd5+ einen Bauern mit Schach, und Kf7? verliert den Turm an Qxf8+.",
+        "fr": "Reprends en e8 avec la tour : Rxe8. Ta tour f8 était attaquée par leur dame en b4. Après Qxe8? Bxd5+ gagne un pion avec échec, et Kf7? perd la tour sur Qxf8+.",
+        "it": "Riprendi in e8 con la torre: Rxe8. La tua torre in f8 era attaccata dalla loro donna in b4. Dopo Qxe8? Bxd5+ vince un pedone con scacco, e Kf7? perde la torre per Qxf8+."
+      }
     },
     {
       "id": "mw4-02",
@@ -18,7 +24,13 @@
       "rating": 1600,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw",
-      "refute": "d7d5 e1e8"
+      "refute": "d7d5 e1e8",
+      "note": {
+        "en": "Only Kf8 holds. Qxd5 takes the bishop but allows Qe8#, and Qe6 or Qf7 lose to the same idea: their queen breaks in on e8. Kh8 avoids mate but leaves you clearly worse.",
+        "de": "Nur Kf8 hält. Qxd5 schlägt den Läufer, erlaubt aber Qe8#, und Qe6 oder Qf7 verlieren mit der gleichen Idee: Ihre Dame dringt auf e8 ein. Kh8 vermeidet das Matt, lässt dich aber klar schlechter stehen.",
+        "fr": "Seul Kf8 tient. Qxd5 prend le fou mais permet Qe8#, et Qe6 ou Qf7 perdent sur la même idée : leur dame entre en e8. Kh8 évite le mat mais te laisse nettement moins bien.",
+        "it": "Solo Kf8 tiene. Qxd5 prende l'alfiere ma permette Qe8#, e Qe6 o Qf7 perdono per la stessa idea: la loro donna entra in e8. Kh8 evita il matto ma ti lascia nettamente peggio."
+      }
     }
   ]
 }

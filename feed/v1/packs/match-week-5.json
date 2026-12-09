@@ -9,7 +9,13 @@
       "rating": 1500,
       "themes": "advantage endgame rookEndgame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5",
-      "refute": "b2b3 c4b3 a4a5 d2c2 a1b1 c2c3"
+      "refute": "b2b3 c4b3 a4a5 d2c2 a1b1 c2c3",
+      "note": {
+        "en": "axb5 opens the a-file for your rook. Next come Ra8+ and Rh8, and their pawn on h7 falls, so your h6 pawn becomes a passed pawn. Slower moves give them time, and the game is level.",
+        "de": "axb5 öffnet die a-Linie für deinen Turm. Dann kommen Ra8+ und Rh8, ihr Bauer auf h7 fällt, und dein h6-Bauer wird ein Freibauer. Langsamere Züge geben ihnen Zeit, und die Partie ist ausgeglichen.",
+        "fr": "axb5 ouvre la colonne a pour ta tour. Ensuite viennent Ra8+ et Rh8, leur pion h7 tombe, et ton pion h6 devient un pion passé. Des coups plus lents leur laissent le temps, et la partie est égale.",
+        "it": "axb5 apre la colonna a per la tua torre. Poi vengono Ra8+ e Rh8, il loro pedone h7 cade, e il tuo pedone h6 diventa un pedone passato. Mosse più lente danno loro tempo, e la partita è pari."
+      }
     },
     {
       "id": "mw5-02",
@@ -18,7 +24,13 @@
       "rating": 1400,
       "themes": "advantage endgame rookEndgame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5",
-      "refute": "g3f4 d2b2 f4e4 b2g2 a1a7 g2g5"
+      "refute": "g3f4 d2b2 f4e4 b2g2 a1a7 g2g5",
+      "note": {
+        "en": "Ra8+ drives their king to e7, then Rh8 and Rxh7 win the h-pawn. After that your pawn on h6 is free to run. A quiet move like Ra2 throws this chance away.",
+        "de": "Ra8+ treibt ihren König nach e7, dann gewinnen Rh8 und Rxh7 den h-Bauern. Danach hat dein Bauer auf h6 freie Bahn. Ein ruhiger Zug wie Ra2 verschenkt diese Chance.",
+        "fr": "Ra8+ chasse leur roi en e7, puis Rh8 et Rxh7 gagnent le pion h. Ensuite, ton pion h6 a la voie libre. Un coup tranquille comme Ra2 laisse passer cette chance.",
+        "it": "Ra8+ spinge il loro re in e7, poi Rh8 e Rxh7 vincono il pedone h. Dopo, il tuo pedone h6 ha la strada libera. Una mossa tranquilla come Ra2 butta via questa occasione."
+      }
     },
     {
       "id": "mw5-03",
@@ -27,7 +39,13 @@
       "rating": 1300,
       "themes": "advantage endgame rookEndgame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5",
-      "refute": "g3f2 d8h8"
+      "refute": "g3f2 d8h8",
+      "note": {
+        "en": "Their rook on d8 attacks yours on h8. Rxh7 saves it and wins a pawn, and your h6 pawn becomes a passed pawn. Trading with Rxd8 is only a draw, and any king move loses the rook to Rxh8.",
+        "de": "Ihr Turm auf d8 greift deinen auf h8 an. Rxh7 rettet ihn und gewinnt einen Bauern, und dein h6-Bauer wird ein Freibauer. Der Tausch Rxd8 ist nur remis, und jeder Königszug verliert den Turm an Rxh8.",
+        "fr": "Leur tour d8 attaque la tienne en h8. Rxh7 la sauve et gagne un pion, et ton pion h6 devient un pion passé. L'échange Rxd8 ne donne que la nulle, et tout coup de roi perd la tour sur Rxh8.",
+        "it": "La loro torre in d8 attacca la tua in h8. Rxh7 la salva e vince un pedone, e il tuo pedone h6 diventa un pedone passato. Il cambio Rxd8 è solo patta, e ogni mossa di re perde la torre per Rxh8."
+      }
     },
     {
       "id": "mw5-04",
@@ -36,7 +54,13 @@
       "rating": 1700,
       "themes": "crushing advancedPawn endgame rookEndgame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-5/ueVpeXxW/qF0qEop5",
-      "refute": "g7g4 f5g4 g3g4 e2e6"
+      "refute": "g7g4 f5g4 g3g4 e2e6",
+      "note": {
+        "en": "e7 heads for e8. Their rook on e2 can't take it, because your rook on g7 guards it. Then Rf7 and Rf8+ clear the way, the pawn becomes a queen, and after Rxe8 Rxe8 you are a whole rook up.",
+        "de": "e7 will nach e8. Ihr Turm auf e2 kann den Bauern nicht schlagen, weil dein Turm auf g7 ihn deckt. Dann machen Rf7 und Rf8+ den Weg frei, der Bauer wird eine Dame, und nach Rxe8 Rxe8 hast du einen ganzen Turm mehr.",
+        "fr": "e7 vise e8. Leur tour e2 ne peut pas prendre le pion, car ta tour g7 le protège. Puis Rf7 et Rf8+ libèrent la voie, le pion devient une dame, et après Rxe8 Rxe8 tu as une tour entière de plus.",
+        "it": "e7 punta a e8. La loro torre in e2 non può prendere il pedone, perché la tua torre in g7 lo protegge. Poi Rf7 e Rf8+ liberano la strada, il pedone diventa donna, e dopo Rxe8 Rxe8 hai una torre intera in più."
+      }
     }
   ]
 }

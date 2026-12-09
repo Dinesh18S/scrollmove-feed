@@ -9,7 +9,13 @@
       "rating": 1400,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX",
-      "refute": "h8e5 d3g6 d4d3 g6h5"
+      "refute": "h8e5 d3g6 d4d3 g6h5",
+      "note": {
+        "en": "e5 opens their queen's diagonal to g6, where Qxg6 would also hit your knight on h5. dxe5 stops it: the pawn on d6 is gone, so your queen on b6 now guards g6 along the row, and Qxg6 loses to Qxg6+. Bxe5 instead allows Qxg6 and Qxh5.",
+        "de": "e5 öffnet ihrer Dame die Diagonale nach g6, wo Qxg6 auch deinen Springer auf h5 angreifen würde. dxe5 verhindert das: Der Bauer auf d6 ist weg, also deckt deine Dame auf b6 jetzt g6 über die Reihe, und Qxg6 verliert gegen Qxg6+. Bxe5 dagegen erlaubt Qxg6 und Qxh5.",
+        "fr": "e5 ouvre à leur dame la diagonale vers g6, où Qxg6 attaquerait aussi ton cavalier h5. dxe5 l'empêche : le pion d6 est parti, ta dame b6 protège donc g6 par la rangée, et Qxg6 perd sur Qxg6+. Bxe5 par contre permet Qxg6 et Qxh5.",
+        "it": "e5 apre alla loro donna la diagonale verso g6, dove Qxg6 attaccherebbe anche il tuo cavallo in h5. dxe5 lo impedisce: il pedone d6 non c'è più, quindi la tua donna in b6 ora difende g6 lungo la traversa, e Qxg6 perde per Qxg6+. Bxe5 invece permette Qxg6 e Qxh5."
+      }
     },
     {
       "id": "mw9-02",
@@ -18,7 +24,13 @@
       "rating": 1700,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX",
-      "refute": "d4d3 c4d5 d7c7 d5a8"
+      "refute": "d4d3 c4d5 d7c7 d5a8",
+      "note": {
+        "en": "Their queen threatens a check on d5 or f7 and then takes your rook on a8. Qe6 covers both squares at once. Other moves lose the rook: d3? Qd5+ Kc7 Qxa8, or Bf6? Qf7+ Kd8 Qd5+ and Qxa8.",
+        "de": "Ihre Dame droht ein Schach auf d5 oder f7 und danach deinen Turm auf a8 zu schlagen. Qe6 deckt beide Felder zugleich. Andere Züge verlieren den Turm: d3? Qd5+ Kc7 Qxa8, oder Bf6? Qf7+ Kd8 Qd5+ und Qxa8.",
+        "fr": "Leur dame menace un échec en d5 ou f7, puis de prendre ta tour en a8. Qe6 couvre les deux cases à la fois. Les autres coups perdent la tour : d3? Qd5+ Kc7 Qxa8, ou Bf6? Qf7+ Kd8 Qd5+ et Qxa8.",
+        "it": "La loro donna minaccia uno scacco in d5 o f7 e poi di prendere la tua torre in a8. Qe6 copre entrambe le case insieme. Le altre mosse perdono la torre: d3? Qd5+ Kc7 Qxa8, oppure Bf6? Qf7+ Kd8 Qd5+ e Qxa8."
+      }
     },
     {
       "id": "mw9-03",
@@ -27,7 +39,13 @@
       "rating": 1500,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX",
-      "refute": "d7c7 c3d4 e6c4 c1c4 c7d6 b5c6"
+      "refute": "d7c7 c3d4 e6c4 c1c4 c7d6 b5c6",
+      "note": {
+        "en": "Block the check with Qc6 and offer the queen trade. On c7 or c8 your king stands on the c-file: cxd4+ is a discovered check from their rook on c1, and mate follows. After Kd6, Qb6+ and Be7+ win your rook on a8.",
+        "de": "Deck das Schach mit Qc6 und biete den Damentausch an. Auf c7 oder c8 steht dein König auf der c-Linie: cxd4+ ist ein Abzugsschach vom Turm auf c1, und es folgt Matt. Nach Kd6 gewinnen Qb6+ und Be7+ deinen Turm auf a8.",
+        "fr": "Pare l'échec avec Qc6 et propose l'échange des dames. En c7 ou c8, ton roi est sur la colonne c : cxd4+ est un échec à la découverte de la tour c1, et le mat suit. Après Kd6, Qb6+ et Be7+ gagnent ta tour en a8.",
+        "it": "Para lo scacco con Qc6 e offri il cambio delle donne. In c7 o c8 il tuo re sta sulla colonna c: cxd4+ è uno scacco di scoperta della torre in c1, e segue il matto. Dopo Kd6, Qb6+ e Be7+ vincono la tua torre in a8."
+      }
     }
   ]
 }

@@ -39,7 +39,7 @@
       "publishedAt": "2026-11-25T06:00:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-1.json",
-      "sha256": "ba71cb798488c3078eacd17fe3d9e99eb0d56aa2b5689091577456bf2e89123d",
+      "sha256": "5605eacaf4a2a66503a82eb43aa760e84554ec4ffdce31abee82690ff745bc2c",
       "blurb": "Sindarov vs Gukesh, drawn in 38 moves. Find the only moves they found.",
       "event": "title-match-2026"
     },
@@ -49,7 +49,7 @@
       "publishedAt": "2026-11-26T12:00:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-3.json",
-      "sha256": "753e96624777fffa2af968478ebe1b8de0df0d0a2d0e4f01c4ec0516c30d042c",
+      "sha256": "7e758047b60ce5ea34fe562b8b87ec3a6091c93284a9de8d13af925d2159fe76",
       "blurb": "Sindarov vs Gukesh, drawn in 60 moves. Two only moves saved the draw. Can you find them?",
       "notify": true,
       "event": "title-match-2026"
@@ -60,7 +60,7 @@
       "publishedAt": "2026-11-28T18:00:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-4.json",
-      "sha256": "e9728f2091a51bd2beb121ade231229b1db899ddf2c15fdddc3dbbe86ba30c04",
+      "sha256": "8424646f45b8a2d13fa60f20616222efadf17df7da81fa3720a57dfc7e8e72aa",
       "blurb": "Gukesh vs Sindarov, drawn in 34 moves. Two only moves kept Black safe. Find them!",
       "notify": true,
       "event": "title-match-2026"
@@ -71,7 +71,7 @@
       "publishedAt": "2026-12-01T18:00:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-5.json",
-      "sha256": "5178e885699eea15a74a65e95446e2202497144cf22d23b74103ca779f1c912c",
+      "sha256": "74d9c765e02b96860021bb7796b1d4dc5d83a5d050129041418c4b96190a77f9",
       "blurb": "Sindarov beat Gukesh in 47 moves. Find the moves that won the rook ending.",
       "event": "title-match-2026"
     },
@@ -81,7 +81,7 @@
       "publishedAt": "2026-12-01T18:30:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-6.json",
-      "sha256": "7de6666e50148cd5036f84ef8d3bc8262190dd73b93e562f86f5ce702a1dc2b7",
+      "sha256": "1a7bfa017d5f67ffa3aa534eafa15363ca6d1b7c62af1ea857643512c2d104c2",
       "blurb": "Sindarov beat Gukesh in 25 moves. Punish the blunder like he did.",
       "notify": true,
       "event": "title-match-2026"
@@ -92,7 +92,7 @@
       "publishedAt": "2026-12-03T12:00:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-7.json",
-      "sha256": "9104b7ee390fca637bef312c1f78fe176384b3f764981ad930b2a9e70ac5bd0d",
+      "sha256": "4f476ca4c80d011071d5e3fb842c2175d35ac44e9f0cb22133c0531bfe2205a8",
       "blurb": "Sindarov vs Gukesh, drawn in 48 moves. One check had only one safe answer.",
       "notify": true,
       "event": "title-match-2026"
@@ -103,7 +103,7 @@
       "publishedAt": "2026-12-06T07:30:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-8.json",
-      "sha256": "201ef3283c3b0146bc06503ed82408e0e5831e9d5b368c8a90ec875c4acf678a",
+      "sha256": "3ed6a7b34fcc1a57851deed95942be9c99f9cf8d4f97e28a7cce953e83f6df8b",
       "blurb": "Gukesh vs Sindarov, drawn in 41 moves. Two checks, and each had only one good answer.",
       "event": "title-match-2026"
     },
@@ -113,7 +113,7 @@
       "publishedAt": "2026-12-06T08:00:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-9.json",
-      "sha256": "539abf39d9f622744620d466859464097ee9351ed8f3f594bf884cd6c4d90ccf",
+      "sha256": "abab16fb7537d7c7a7568dc46ba46dd271d43288ee5f6df7550088430800af2f",
       "blurb": "Sindarov vs Gukesh, drawn in 41 moves. Three only moves in a row saved Black.",
       "notify": true,
       "event": "title-match-2026"
@@ -124,7 +124,7 @@
       "publishedAt": "2026-12-06T21:30:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-10.json",
-      "sha256": "c81bd5588865b3b26ecb60123192b6ee90511ad493e1f77b32b90a2bc9c9c921",
+      "sha256": "6cad6aa35425d931ac1527572e461d65dc5018a5f36f07af369a0527016f6c44",
       "blurb": "Gukesh vs Sindarov, drawn in 43 moves. Four only moves, the last one saved the game.",
       "notify": true,
       "event": "title-match-2026"
@@ -135,7 +135,7 @@
       "publishedAt": "2026-12-08T10:30:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-11.json",
-      "sha256": "0f99d86d4f7896bb664e6657d22c3cbb0042fcbcb93c9e9d61297384b963048a",
+      "sha256": "0a099ea60443758a64a7b1de7d5cf174bd137ece330bd2dd9d3d0cdca1922020",
       "blurb": "Gukesh beat Sindarov in 68 moves. One check held the rook ending, one king move won it.",
       "notify": true,
       "event": "title-match-2026"
@@ -146,7 +146,7 @@
       "publishedAt": "2026-12-08T18:30:00Z",
       "pro": false,
       "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-12.json",
-      "sha256": "37de281e75ee5b9fe6949acac4ff77dc0c9cb06f8db019e9ea6965a45f9193a8",
+      "sha256": "9f508770682d8717dc35bef2f9b0554296f9baf91a9e4182b29e11f45ca3517f",
       "blurb": "Sindarov beat Gukesh in 33 moves. One move punished the blunder. Can you find it?",
       "notify": true,
       "event": "title-match-2026"

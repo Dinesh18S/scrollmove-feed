@@ -9,7 +9,13 @@
       "rating": 1500,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn",
-      "refute": "b2c3 d5a5 d1d3 f6h5 d4e3 g7c3"
+      "refute": "b2c3 d5a5 d1d3 f6h5 d4e3 g7c3",
+      "note": {
+        "en": "Kb1 steps out of check and keeps everything protected. Blocking with Qc3 or Qc4 loses the queen to the rook on c8, and after Kd2 Qf5 your king and the bishop on b2 come under fire.",
+        "de": "Kb1 geht aus dem Schach und hält alles gedeckt. Das Dazwischenziehen mit Qc3 oder Qc4 verliert die Dame an den Turm auf c8, und nach Kd2 Qf5 geraten dein König und der Läufer auf b2 unter Beschuss.",
+        "fr": "Kb1 sort de l'échec et garde tout protégé. S'interposer avec Qc3 ou Qc4 perd la dame contre la tour c8, et après Kd2 Qf5, ton roi et le fou b2 passent sous le feu.",
+        "it": "Kb1 esce dallo scacco e tiene tutto protetto. Interporre con Qc3 o Qc4 perde la donna contro la torre in c8, e dopo Kd2 Qf5 il tuo re e l'alfiere in b2 finiscono sotto tiro."
+      }
     },
     {
       "id": "mw8-02",
@@ -18,7 +24,13 @@
       "rating": 1200,
       "themes": "defensiveMove middlegame oneMove master",
       "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn",
-      "refute": "b1c1 c3d1"
+      "refute": "b1c1 c3d1",
+      "note": {
+        "en": "Their knight gives check and also attacks your rook on d1. Take it: Bxc3. Any king move lets Nxd1, and you lose the rook.",
+        "de": "Ihr Springer gibt Schach und greift auch deinen Turm auf d1 an. Schlag ihn: Bxc3. Jeder Königszug erlaubt Nxd1, und du verlierst den Turm.",
+        "fr": "Leur cavalier fait échec et attaque aussi ta tour en d1. Prends-le : Bxc3. Tout coup de roi permet Nxd1, et tu perds la tour.",
+        "it": "Il loro cavallo dà scacco e attacca anche la tua torre in d1. Catturalo: Bxc3. Ogni mossa di re permette Nxd1, e perdi la torre."
+      }
     }
   ]
 }
