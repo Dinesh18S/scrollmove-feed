@@ -8,7 +8,8 @@
       "moves": "a8c8 c1b1",
       "rating": 1500,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn",
+      "refute": "b2c3 d5a5 d1d3 f6h5 d4e3 g7c3"
     },
     {
       "id": "mw8-02",
@@ -16,7 +17,8 @@
       "moves": "d5c3 b2c3",
       "rating": 1200,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn",
+      "refute": "b1c1 c3d1"
     }
   ]
 }

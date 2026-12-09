@@ -8,7 +8,8 @@
       "moves": "d6d5 c5c6",
       "rating": 1500,
       "themes": "defensiveMove endgame rookEndgame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc",
+      "refute": "f2f3 d5c5"
     },
     {
       "id": "mw11-02",

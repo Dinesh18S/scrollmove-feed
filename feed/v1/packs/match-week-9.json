@@ -8,7 +8,8 @@
       "moves": "e4e5 d6e5",
       "rating": 1400,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX",
+      "refute": "h8e5 d3g6 d4d3 g6h5"
     },
     {
       "id": "mw9-02",
@@ -16,7 +17,8 @@
       "moves": "d3c4 b6e6",
       "rating": 1700,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX",
+      "refute": "d4d3 c4d5 d7c7 d5a8"
     },
     {
       "id": "mw9-03",
@@ -24,7 +26,8 @@
       "moves": "c4b5 e6c6",
       "rating": 1500,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX",
+      "refute": "d7c7 c3d4 e6c4 c1c4 c7d6 b5c6"
     }
   ]
 }

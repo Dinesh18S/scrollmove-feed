@@ -8,7 +8,8 @@
       "moves": "e1e8 f8e8",
       "rating": 1400,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw",
+      "refute": "g8f7 b4f8"
     },
     {
       "id": "mw4-02",
@@ -16,7 +17,8 @@
       "moves": "f3d5 g8f8",
       "rating": 1600,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz/IriXvwPw",
+      "refute": "d7d5 e1e8"
     }
   ]
 }

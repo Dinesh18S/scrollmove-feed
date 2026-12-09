@@ -8,7 +8,8 @@
       "moves": "g4e5 c6e5",
       "rating": 1200,
       "themes": "middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq",
+      "refute": "d7d6 e5f7 d6e6 f7h8"
     },
     {
       "id": "mw7-02",

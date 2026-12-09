@@ -8,7 +8,8 @@
       "moves": "g3f3 d5d4",
       "rating": 1600,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF/q6Dz7E8d"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-6/b0ACq4LF/q6Dz7E8d",
+      "refute": "d8d6 e3b6"
     },
     {
       "id": "mw6-02",

@@ -8,7 +8,8 @@
       "moves": "a4h4 h7f6",
       "rating": 1300,
       "themes": "middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF",
+      "refute": "h2g3 h4g3 h7f6 g7f6 f2g3 e8e3"
     },
     {
       "id": "mw10-02",
@@ -16,7 +17,8 @@
       "moves": "f2f4 e5e6",
       "rating": 1600,
       "themes": "defensiveMove endgame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF",
+      "refute": "e5e4 h1h8 f8e7 e3e4"
     },
     {
       "id": "mw10-03",
@@ -24,7 +26,8 @@
       "moves": "c5c4 d3f1",
       "rating": 1500,
       "themes": "defensiveMove middlegame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF",
+      "refute": "g4g7 c4d3 c2d3 e5f5"
     },
     {
       "id": "mw10-04",
@@ -32,7 +35,8 @@
       "moves": "d2c2 f6f7",
       "rating": 1400,
       "themes": "defensiveMove endgame oneMove master",
-      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF"
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF",
+      "refute": "h4c4 d5c4 f6f7"
     }
   ]
 }
