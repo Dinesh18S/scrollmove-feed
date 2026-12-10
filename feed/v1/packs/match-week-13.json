@@ -1,0 +1,65 @@
+{
+  "id": "match-week-13",
+  "title": "Match Week: Game 13",
+  "puzzles": [
+    {
+      "id": "mw13-01",
+      "fen": "6k1/5pb1/3Np2p/pQ1pq1p1/P5P1/1P5P/5PK1/8 w - - 0 44",
+      "moves": "b5e8 g8h7",
+      "rating": 1300,
+      "themes": "defensiveMove endgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX",
+      "refute": "g7f8 e8f7 g8h8 f7f8",
+      "note": {
+        "en": "Only two moves get out of check. Bf8? blocks, but Qxf7+ Kh8 Qxf8+ wins the bishop, because the knight on d6 guards f7. Kh7 steps away, and your queen on e5 still attacks that knight, so they must spend a move guarding it.",
+        "de": "Nur zwei Züge beenden das Schach. Bf8? blockt, aber Qxf7+ Kh8 Qxf8+ gewinnt den Läufer, weil der Springer auf d6 f7 deckt. Kh7 weicht aus, und deine Dame auf e5 greift diesen Springer weiter an, also müssen sie einen Zug zum Decken verwenden.",
+        "fr": "Seuls deux coups parent l'échec. Bf8? s'interpose, mais Qxf7+ Kh8 Qxf8+ gagne le fou, car le cavalier en d6 protège f7. Kh7 s'écarte, et ta dame en e5 attaque toujours ce cavalier : ils doivent passer un coup à le protéger.",
+        "it": "Solo due mosse parano lo scacco. Bf8? si interpone, ma Qxf7+ Kh8 Qxf8+ vince l'alfiere, perché il cavallo in d6 difende f7. Kh7 si sposta, e la tua donna in e5 attacca ancora quel cavallo: devono spendere una mossa per difenderlo."
+      }
+    },
+    {
+      "id": "mw13-02",
+      "fen": "8/3Q1Nbk/4p2p/p3q1p1/P2p2P1/1P5P/5PK1/8 b - - 0 46",
+      "moves": "e5e4 g2g1",
+      "rating": 1500,
+      "themes": "defensiveMove endgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX",
+      "note": {
+        "en": "Only Kg1 holds. On h2 or g3 your king runs into Qf4+, and with Kg6 your knight on f7 falls: Kh2? d3 Kg3 Kg6, then Qf4+ and Qxf7. f3? lets the queen in with Qe2+. From g1, after d3 your knight gets back in time with Nd8.",
+        "de": "Nur Kg1 hält. Auf h2 oder g3 läuft dein König in Qf4+, und mit Kg6 fällt dein Springer auf f7: Kh2? d3 Kg3 Kg6, dann Qf4+ und Qxf7. f3? lässt die Dame mit Qe2+ herein. Von g1 aus kommt dein Springer nach d3 mit Nd8 rechtzeitig zurück.",
+        "fr": "Seul Kg1 tient. En h2 ou g3, ton roi tombe sur Qf4+, et avec Kg6 ton cavalier en f7 tombe : Kh2? d3 Kg3 Kg6, puis Qf4+ et Qxf7. f3? laisse entrer la dame avec Qe2+. Depuis g1, après d3, ton cavalier revient à temps avec Nd8.",
+        "it": "Solo Kg1 tiene. In h2 o g3 il tuo re finisce sotto Qf4+, e con Kg6 il tuo cavallo in f7 cade: Kh2? d3 Kg3 Kg6, poi Qf4+ e Qxf7. f3? fa entrare la donna con Qe2+. Da g1, dopo d3 il tuo cavallo torna in tempo con Nd8."
+      }
+    },
+    {
+      "id": "mw13-03",
+      "fen": "8/3Q1Nbk/4p2p/p5p1/P2pq1P1/1P5P/5P2/6K1 b - - 2 47",
+      "moves": "d4d3 f7d8",
+      "rating": 1800,
+      "themes": "defensiveMove endgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX",
+      "refute": "f7e5 e4e1 g1g2 e1e5 d7d3",
+      "note": {
+        "en": "Nd8 heads for e6, where the knight guards g7 and Qxg7 becomes mate. In the game Qe1+ Kg2 d2 Nxe6 followed, and they had to keep checking. Ne5? looks active but loses the knight: Qe1+ Kg2 Qxe5.",
+        "de": "Nd8 steuert e6 an, wo der Springer g7 deckt und Qxg7 matt wird. In der Partie folgte Qe1+ Kg2 d2 Nxe6, und sie mussten weiter Schach geben. Ne5? sieht aktiv aus, verliert aber den Springer: Qe1+ Kg2 Qxe5.",
+        "fr": "Nd8 file vers e6, où le cavalier protège g7 et Qxg7 devient mat. Dans la partie, Qe1+ Kg2 d2 Nxe6 a suivi, et ils ont dû continuer à donner échec. Ne5? a l'air actif mais perd le cavalier : Qe1+ Kg2 Qxe5.",
+        "it": "Nd8 punta verso e6, dove il cavallo difende g7 e Qxg7 diventa matto. Nella partita è seguito Qe1+ Kg2 d2 Nxe6, e hanno dovuto continuare a dare scacco. Ne5? sembra attivo ma perde il cavallo: Qe1+ Kg2 Qxe5."
+      }
+    },
+    {
+      "id": "mw13-04",
+      "fen": "3N4/3Q2bk/4p2p/p5p1/P5P1/1P1p3P/5PK1/4q3 b - - 3 49",
+      "moves": "d3d2 d8e6",
+      "rating": 1700,
+      "themes": "defensiveMove endgame oneMove master",
+      "gameUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX",
+      "refute": "h3h4 d2d1r d7d1 e1d1 h4g5 d1g4",
+      "note": {
+        "en": "Nxe6 guards g7, so Qxg7 is now mate: d1=Q? Qxg7#. They must keep checking, and when the pawn does queen, Nxg5+ hxg5 Qxd1 takes it, because your queen on d7 sees the d-file. Qxe6? Qxe6 Nxe6 d1=Q loses: your queen is gone and theirs stays.",
+        "de": "Nxe6 deckt g7, also ist Qxg7 jetzt matt: d1=Q? Qxg7#. Sie müssen weiter Schach geben, und wenn der Bauer doch umwandelt, schlägt Nxg5+ hxg5 Qxd1 die neue Dame, weil deine Dame auf d7 die d-Linie sieht. Qxe6? Qxe6 Nxe6 d1=Q verliert: deine Dame ist weg, ihre bleibt.",
+        "fr": "Nxe6 protège g7, donc Qxg7 est maintenant mat : d1=Q? Qxg7#. Ils doivent continuer à donner échec, et quand le pion fait dame, Nxg5+ hxg5 Qxd1 la prend, car ta dame en d7 voit la colonne d. Qxe6? Qxe6 Nxe6 d1=Q perd : ta dame est partie, la leur reste.",
+        "it": "Nxe6 difende g7, quindi Qxg7 ora è matto: d1=Q? Qxg7#. Devono continuare a dare scacco, e quando il pedone promuove, Nxg5+ hxg5 Qxd1 prende la nuova donna, perché la tua donna in d7 vede la colonna d. Qxe6? Qxe6 Nxe6 d1=Q perde: la tua donna sparisce, la loro resta."
+      }
+    }
+  ]
+}

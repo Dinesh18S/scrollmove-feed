@@ -152,6 +152,17 @@
       "event": "title-match-2026"
     },
     {
+      "id": "match-week-13",
+      "title": "Match Week: Game 13",
+      "publishedAt": "2026-12-10T20:30:00Z",
+      "pro": false,
+      "url": "https://dinesh18s.github.io/scrollmove-feed/feed/v1/packs/match-week-13.json",
+      "sha256": "4fabf5ec100f3806085f1a0d9731ba72866b5f0f81ebc2abea7a11e6c16cd201",
+      "blurb": "Sindarov vs Gukesh, drawn in 69 moves. Black's pawn queened, and only moves saved White.",
+      "notify": true,
+      "event": "title-match-2026"
+    },
+    {
       "id": "train-week-2026-12-07",
       "title": "Master, week of 2026-12-07",
       "publishedAt": "2026-12-07T00:00:00Z",
